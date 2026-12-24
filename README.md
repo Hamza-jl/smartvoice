@@ -1,4 +1,4 @@
-# SmartVoice
+# SMARTVOICE
 
 Turn voiceovers into text and subtitles on your own computer. SmartVoice runs
 [Whisper large-v3-turbo](https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo)
@@ -34,7 +34,7 @@ Measured on a laptop RTX 3050 (4 GB):
 1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/).
 2. Get the code:
    ```
-   git clone https://github.com/Hamza-jl/smartvoice.git
+   git clone https://github.com/Hamza-jl/SMARTVOICE.git
    ```
 3. Double-click `start.bat`.
 
