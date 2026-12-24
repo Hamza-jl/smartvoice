@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartVoice — Devoteam</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <!-- Icônes -->
+  <svg hidden>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m0 0L7 9m5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0m-7 7v3"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 6h16M4 11h16M4 16h10"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <a class="brand" href="/">
+      <img src="/static/logo-devoteam.svg" alt="Devoteam" width="136" height="40">
+      <span class="brand-tool">Smart<em>Voice</em></span>
+    </a>
+    <span class="status" id="status" role="status" data-state="loading">Connexion…</span>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <span class="label">Transcription locale</span>
+      <h1>De la voix off <strong>au texte</strong></h1>
+      <p>Déposez vos enregistrements, relisez, exportez. Tout est traité sur ce poste : aucun audio ne quitte la machine.</p>
+    </div>
+
+    <div class="grid">
+      <section class="card" aria-labelledby="t-audio">
+        <h2 id="t-audio"><svg class="ic"><use href="#i-mic"/></svg>Audio</h2>
+
+        <button type="button" class="drop" id="drop">
+          <svg class="ic"><use href="#i-upload"/></svg>
+          <span class="drop-title">Déposez vos fichiers</span>
+          <span class="drop-sub">ou cliquez pour les choisir : MP3, WAV, M4A…</span>
+        </button>
+        <input type="file" id="files" accept="audio/*,video/*,.mkv,.flac,.ogg,.opus" multiple hidden>
+        <button type="button" class="btn ghost wide" id="record"><svg class="ic"><use href="#i-mic"/></svg><span>Enregistrer au micro</span></button>
+
+        <ul class="files" id="list"></ul>
+
+        <label for="language">Langue</label>
+        <select id="language">
+          <option value="">Détection automatique</option>
+          <option value="fr">Français</option>
+          <option value="en">Anglais</option>
+          <option value="ar">Arabe</option>
+          <option value="es">Espagnol</option>
+          <option value="de">Allemand</option>
+          <option value="it">Italien</option>
+          <option value="pt">Portugais</option>
+          <option value="nl">Néerlandais</option>
+          <option value="tr">Turc</option>
+        </select>
+
+        <label for="vocabulary">Noms et termes à respecter <span class="opt">facultatif</span></label>
+        <input type="text" id="vocabulary" maxlength="300" placeholder="Devoteam, SmartPCA, DMIA" autocomplete="off">
+
+        <button type="button" class="btn wide" id="go" disabled>Transcrire</button>
+      </section>
+
+      <section class="card" aria-labelledby="t-text">
+        <h2 id="t-text"><svg class="ic"><use href="#i-text"/></svg><span id="title">Transcription</span></h2>
+
+        <div class="empty" id="empty">
+          <svg class="ic"><use href="#i-text"/></svg>
+          <p>Le texte apparaîtra ici, phrase par phrase, dès le début de la transcription.</p>
+        </div>
+
+        <div id="result" hidden>
+          <audio id="player" controls preload="metadata"></audio>
+          <div class="progress" id="progress" role="progressbar" aria-label="Avancement" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+          <p class="meta" id="meta" aria-live="polite"></p>
+          <ol class="segments" id="segments"></ol>
+          <button type="button" class="link" id="retry">Refaire avec les réglages actuels</button>
+          <div class="actions" id="actions">
+            <button type="button" class="btn" id="copy">Copier le texte</button>
+            <button type="button" class="btn ghost" data-export="txt">Texte .txt</button>
+            <button type="button" class="btn ghost" data-export="srt">Sous-titres .srt</button>
+            <button type="button" class="btn ghost" data-export="vtt">Sous-titres .vtt</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

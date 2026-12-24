@@ -1,0 +1,15 @@
+Lundi matin, huit heures quinze. Dans une banque de Tunis, les écrans s'éteignent un par un. Le réseau ne répond plus, les agences appellent, et personne ne sait encore ce qui se passe.
+
+Que faire dans les dix premières minutes ? Qui prévenir ? Et surtout, quelles activités faut-il relancer en priorité ?
+
+C'est exactement à ces questions que répond un plan de continuité d'activité. Son principe est simple : prévoir aujourd'hui ce que l'on fera le jour où tout s'arrête.
+
+La première étape consiste à dresser la liste des activités de l'entreprise. Pour chacune, on se demande combien de temps elle peut rester à l'arrêt sans conséquence grave. Pour les virements, ce sera peut-être deux heures. Pour les archives, trois semaines.
+
+Vient ensuite l'analyse des ressources. De combien de personnes a-t-on besoin ? Quelles applications sont indispensables ? Quels fournisseurs doivent rester joignables, même un dimanche à minuit ?
+
+Avec ces réponses, on construit des solutions concrètes : un site de repli à vingt-cinq kilomètres, des sauvegardes testées chaque mois, une cellule de crise dont chaque membre connaît son rôle.
+
+Mais un plan qui dort dans un tiroir ne protège personne. Il faut l'exercer, le corriger, puis l'exercer encore. En moyenne, une équipe entraînée réagit bien plus vite qu'une équipe qui découvre la procédure.
+
+Ce lundi matin, à neuf heures quarante, les virements ont repris. Les clients n'ont presque rien remarqué. Ce n'était pas de la chance : c'était de la préparation.

@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:02,020
+Lundi matin, 8h15.
+
+2
+00:00:02,540 --> 00:00:06,220
+Dans une banque de Tunis, les écrans s'éteignent un par un.
+
+3
+00:00:06,760 --> 00:00:12,380
+Le réseau ne répond plus, les agents s'appellent, et personne ne sait encore ce qui se passe.
+
+4
+00:00:12,920 --> 00:00:15,940
+Que faire dans les dix premières minutes ?
+
+5
+00:00:15,940 --> 00:00:17,440
+Qui prévenir ?
+
+6
+00:00:17,940 --> 00:00:22,340
+Et surtout, quelles activités faut-il relancer en priorité ?
+
+7
+00:00:22,340 --> 00:00:27,160
+C'est exactement à ces questions que répond un plan de continuité d'activité.
+
+8
+00:00:27,800 --> 00:00:32,840
+Son principe est simple, prévoir aujourd'hui ce que l'on fera le jour où tout s'arrête.
+
+9
+00:00:33,420 --> 00:00:38,100
+La première étape consiste à dresser la liste des activités de l'entreprise.
+
+10
+00:00:38,740 --> 00:00:44,260
+Pour chacune, on se demande combien de temps elle peut rester à l'arrêt sans conséquences graves.
+
+11
+00:00:44,920 --> 00:00:47,860
+Pour les virements, ce sera peut-être deux heures.
+
+12
+00:00:48,480 --> 00:00:50,820
+Pour les archives, trois semaines.
+
+13
+00:00:51,520 --> 00:00:54,000
+Vient ensuite l'analyse des ressources.
+
+14
+00:00:54,620 --> 00:00:57,140
+De combien de personnes a-t-on besoin ?
+
+15
+00:00:57,980 --> 00:01:00,900
+Quelles applications sont indispensables ?
+
+16
+00:01:01,300 --> 00:01:05,720
+Quels fournisseurs doivent rester joignables, même un dimanche à minuit ?
+
+17
+00:01:05,720 --> 00:01:13,040
+Avec ces réponses, on construit des solutions concrètes, un site de repli à 25 km, des sauvegardes
+
+18
+00:01:13,040 --> 00:01:17,020
+testées chaque mois, une cellule de crise dont chaque membre connaît son rôle.
+
+19
+00:01:17,620 --> 00:01:21,120
+Mais un plan qui dort dans un tiroir ne protège personne.
+
+20
+00:01:21,800 --> 00:01:25,660
+Il faut l'exercer, le corriger, puis l'exercer encore.
+
+21
+00:01:26,300 --> 00:01:32,100
+En moyenne, une équipe entraînée réagit bien plus vite qu'une équipe qui découvre la procédure.
+
+22
+00:01:32,660 --> 00:01:36,760
+Ce lundi matin, à 9h40, les virements ont repris.
+
+23
+00:01:37,340 --> 00:01:40,040
+Les clients n'ont presque rien remarqué.
+
+24
+00:01:40,620 --> 00:01:44,000
+Ce n'était pas de la chance, c'était de la préparation.

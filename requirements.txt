@@ -1,0 +1,5 @@
+faster-whisper>=1.1,<2
+av<17  # newer releases break faster-whisper 1.2
+fastapi
+uvicorn
+nvidia-cublas-cu12==12.9.2.10; sys_platform == "win32"
